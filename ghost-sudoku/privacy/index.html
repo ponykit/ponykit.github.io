@@ -1,114 +1,29 @@
 <!doctype html>
-<html lang="ko">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>유령 스도쿠 개인정보처리방침 · Ghost Sudoku Privacy Policy · おばけナンプレ プライバシーポリシー</title>
+  <title>Privacy Policy · 개인정보처리방침 · プライバシーポリシー</title>
+  <meta http-equiv="refresh" content="0; url=https://ponykit.github.io/ghost-puzzle/privacy/">
   <style>
     :root { color-scheme: light; font-family: system-ui, sans-serif; color: #1f3346; background: #f1f8fd; }
     body { margin: 0 auto; padding: 32px 24px 64px; max-width: 720px; line-height: 1.7; }
     h1, h2 { line-height: 1.3; } h2 { font-size: 1.2rem; margin-top: 1.8em; }
     a { color: #1d5c8c; text-underline-offset: .18em; overflow-wrap: anywhere; }
-    nav a { margin-right: 1.25rem; } section { scroll-margin-top: 1rem; }
-    hr { border: 0; border-top: 1px solid #a7bfd1; margin: 3rem 0; }
+    nav a { margin-right: 1.25rem; } nav a[aria-current] { color: inherit; font-weight: 700; text-decoration: none; }
     .scroll { overflow-x: auto; } table { border-collapse: collapse; font-size: .92rem; min-width: 560px; }
     th, td { border: 1px solid #b9cddc; padding: .45rem .55rem; text-align: left; vertical-align: top; }
     th { background: #e2eff8; }
     th:nth-child(2), td:nth-child(2) { white-space: nowrap; }
+    ul.langs { list-style: none; padding: 0; font-size: 1.15rem; } ul.langs li { margin: .6rem 0; }
   </style>
 </head>
 <body>
 <main>
-<nav aria-label="Language"><a href="#ko" lang="ko">한국어</a><a href="#en" lang="en">English</a><a href="#ja" lang="ja">日本語</a></nav>
-<section id="ko" lang="ko">
-<h1>유령 스도쿠 개인정보처리방침</h1>
-<ul><li>시행일: 2026년 12월 10일</li><li>운영자: 뿜뿜(Ponykit)</li><li>문의: <a href="mailto:ponykit@gmail.com">ponykit@gmail.com</a></li></ul>
-<p>이 방침은 Android 앱 "유령 스도쿠"(이하 "앱")에 적용됩니다.</p>
-<h2>1. 앱이 직접 다루는 정보</h2>
-<p>앱에는 계정·회원 가입·운영자 서버가 없습니다. 진행 상황(깬 스테이지, 기록, 오늘의 퍼즐 연속 기록)과 설정은 이 기기 안에만 저장되며 운영자에게 전송되지 않습니다. 앱을 지우면 기기 안의 정보도 함께 지워집니다. 기기의 Android 백업 설정에 따라 이 정보가 이용자의 Google 계정 백업에 포함될 수 있습니다.</p>
-<h2>2. 광고 (Google AdMob)</h2>
-<p>첫 장(20판) 뒤에는 스테이지 사이에 하루 한 번 전면 광고를 보여 주며, 이를 위해 Google의 Google Mobile Ads SDK를 씁니다. 이 SDK는 광고 제공·측정·분석·부정 사용 방지를 위해 다음 정보를 자동으로 수집해 Google에 전송합니다(전송은 TLS로 암호화).</p>
-<ul><li>IP 주소(대략적인 위치를 추정하는 데 쓰임)</li><li>앱 안 상호작용(앱 실행, 탭, 영상 시청 등)</li><li>진단 정보(비정상 종료 기록, 실행 시간 등)</li><li>기기 식별자(Android 광고 ID, 앱 세트 ID)</li></ul>
-<p>유럽경제지역·영국 등 법이 요구하는 지역에서는 Google의 동의 도구(User Messaging Platform)로 먼저 동의를 묻고, 앱 설정의 "광고 설정"에서 언제든 바꿀 수 있습니다. 광고 ID는 Android 설정에서 재설정하거나 삭제할 수 있습니다. 광고 제거를 구매하면 광고를 보여 주지 않습니다. 광고는 13세 이상에게 맞는 등급(PG 이하)만 요청합니다.</p>
-<h2>3. 사용 통계와 원격 설정 (Google Firebase)</h2>
-<p>앱을 고치고 광고 횟수를 조정하기 위해 Google Analytics for Firebase와 Firebase Remote Config를 씁니다.</p>
-<ul><li>앱이 보내는 사건: 스테이지 완료(스테이지 번호·실수 수·걸린 시간·다시 하기 여부·평가), 오늘의 퍼즐 완료(번호·실수 수·걸린 시간·연속 일수), 결과 공유(오늘/지난 퍼즐, 공유 방식). 이름·연락처처럼 개인을 알아볼 수 있는 정보는 보내지 않습니다.</li><li>Firebase가 자동으로 수집하는 정보: 앱 인스턴스 ID와 Firebase 설치 ID, 가린 IP 주소에서 얻은 대략적인 위치, 앱 실행·화면·세션 정보, 앱 안 구매 사건(상품 ID·이름·가격), 국가·언어·시간대·운영체제 버전.</li><li>앱은 Firebase가 광고 ID를 수집하지 않도록, 광고 개인화 신호를 쓰지 않도록 설정합니다.</li><li>전송은 HTTPS(TLS)로 암호화됩니다. 보관 기간: Google Analytics의 이벤트 단위 데이터는 2개월, 사용자 단위 데이터는 마지막 활동 뒤 14개월 동안 보관한 뒤 지웁니다(합산 보고서는 남음).</li></ul>
-<h2>4. 구매 (Google Play 결제)</h2>
-<p>광고 제거 구매는 Google Play가 처리합니다. 앱은 결제 수단 정보를 받지 않으며, 구매 여부만 기기에서 Google Play에 직접 확인합니다(운영자 서버를 거치지 않음).</p>
-<h2>5. Google Play의 업데이트·리뷰 기능</h2>
-<p>새 버전 안내와 앱 안 리뷰 요청은 Google Play가 처리합니다. 앱은 이용자가 리뷰를 남겼는지 알 수 없습니다.</p>
-<h2>6. 알림과 공유</h2>
-<ul><li>"오늘의 퍼즐" 알림은 기기 안에서 예약되며(서버 없음) 설정의 "퍼즐 알림"에서 끌 수 있습니다.</li><li>결과 공유는 기기의 공유 창을 쓰며, 무엇을 어디로 보낼지는 이용자가 고릅니다. 공유 글에는 퍼즐 번호·걸린 시간·실수 수·연속 일수와 스토어 링크가 들어갑니다.</li></ul>
-<h2>7. 정보를 받는 곳(국외 이전)</h2>
-<div class="scroll"><table><thead><tr><th>받는 곳</th><th>나라</th><th>항목</th><th>목적</th><th>시점·방법</th></tr></thead><tbody><tr><td>Google LLC (AdMob, User Messaging Platform)</td><td>미국</td><td>2절의 항목</td><td>광고 제공·측정, 동의 관리, 부정 사용 방지</td><td>앱을 쓰는 동안 SDK가 네트워크로 전송</td></tr><tr><td>Google LLC (Firebase)</td><td>미국</td><td>3절의 항목</td><td>사용 통계, 원격 설정</td><td>앱을 쓰는 동안 SDK가 네트워크로 전송</td></tr><tr><td>Google LLC (Google Play)</td><td>미국</td><td>구매 상태</td><td>구매 처리·확인</td><td>구매·실행 때</td></tr></tbody></table></div>
-<p>보유 기간은 Google의 방침과 설정을 따릅니다. Google 개인정보처리방침: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a> · Google 파트너 사이트·앱의 데이터 사용: <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a></p>
-<h2>8. 아동</h2>
-<p>이 앱은 13세 이상을 대상으로 하며 13세 미만 아동을 대상으로 하지 않습니다.</p>
-<h2>9. 이용자의 선택</h2>
-<ul><li>광고 동의(해당 지역): 앱 설정 → 광고 설정</li><li>광고 ID: Android 설정</li><li>기기 안 정보: 앱 삭제</li><li>그 밖의 요청·문의: 위 문의처</li></ul>
-<h2>10. 변경</h2>
-<p>이 방침을 바꾸면 이 페이지에 새 시행일과 함께 알립니다.</p>
-</section>
-<hr>
-<section id="en" lang="en">
-<h1>Ghost Sudoku Privacy Policy</h1>
-<ul><li>Effective date: December 10, 2026</li><li>Operator: Ponykit (뿜뿜)</li><li>Contact: <a href="mailto:ponykit@gmail.com">ponykit@gmail.com</a></li></ul>
-<p>This policy applies to the Android app "Ghost Sudoku" (the "app").</p>
-<h2>1. Information the app itself handles</h2>
-<p>The app has no accounts, no sign-up and no server of ours. Your progress (stages cleared, records, daily streak) and settings are stored only on this device and are never sent to us. Uninstalling the app deletes them. Depending on your Android backup settings, they may be included in your Google account backup.</p>
-<h2>2. Ads (Google AdMob)</h2>
-<p>After the first chapter (20 stages), the app shows at most one full-screen ad a day between stages, using Google's Google Mobile Ads SDK. To serve, measure and analyse ads and to prevent fraud, the SDK automatically collects the following and sends it to Google, encrypted in transit with TLS:</p>
-<ul><li>IP address (used to estimate general location)</li><li>Interactions in the app (app launches, taps, video views)</li><li>Diagnostic information (crash logs, launch time and the like)</li><li>Device identifiers (Android advertising ID, app set ID)</li></ul>
-<p>Where the law requires it (such as the EEA and the UK), Google's consent tool (User Messaging Platform) asks for your consent first, and you can change your choice at any time under "Ad choices" in the app's settings. You can reset or delete the advertising ID in Android's settings. After you buy Remove ads, the app shows no ads. The app only requests ads rated suitable for ages 13 and up (PG or below).</p>
-<h2>3. Usage statistics and remote settings (Google Firebase)</h2>
-<p>To improve the app and tune how often ads show, the app uses Google Analytics for Firebase and Firebase Remote Config.</p>
-<ul><li>Events the app sends: stage complete (stage number, mistakes, time taken, whether it was a replay, rating), daily puzzle complete (number, mistakes, time taken, streak), result shared (today's or a past puzzle, how it was shared). Nothing that identifies you, such as a name or contact details, is sent.</li><li>What Firebase collects automatically: an app instance ID and Firebase installation ID, approximate location derived from a masked IP address, app launches, screens and sessions, in-app purchase events (product ID, name and price), country, language, time zone and OS version.</li><li>The app tells Firebase not to collect the advertising ID and not to use ad personalisation signals.</li><li>Data is encrypted in transit (HTTPS/TLS). Retention: Google Analytics keeps event-level data for 2 months and user-level data for 14 months after the last activity, then deletes it (aggregated reports remain).</li></ul>
-<h2>4. Purchases (Google Play billing)</h2>
-<p>Google Play handles the Remove ads purchase. The app never receives your payment details; it only asks Google Play, directly from the device, whether the purchase is owned (no server of ours is involved).</p>
-<h2>5. Google Play updates and reviews</h2>
-<p>Google Play handles notices of new versions and in-app review requests. The app cannot tell whether you left a review.</p>
-<h2>6. Notifications and sharing</h2>
-<ul><li>The daily puzzle reminder is scheduled on the device (no server) and can be turned off under "Daily reminder" in the settings.</li><li>Sharing a result uses your device's share sheet; you choose what to send and where. The shared text holds the puzzle number, time, mistakes, streak and a store link.</li></ul>
-<h2>7. Who receives data (transfers abroad)</h2>
-<div class="scroll"><table><thead><tr><th>Recipient</th><th>Country</th><th>Data</th><th>Purpose</th><th>When and how</th></tr></thead><tbody><tr><td>Google LLC (AdMob, User Messaging Platform)</td><td>United States</td><td>Section 2</td><td>Serving and measuring ads, consent, fraud prevention</td><td>Sent by the SDK over the network while you use the app</td></tr><tr><td>Google LLC (Firebase)</td><td>United States</td><td>Section 3</td><td>Usage statistics, remote settings</td><td>Sent by the SDK over the network while you use the app</td></tr><tr><td>Google LLC (Google Play)</td><td>United States</td><td>Purchase state</td><td>Processing and checking the purchase</td><td>At purchase and at launch</td></tr></tbody></table></div>
-<p>Retention follows Google's policies and settings. Google Privacy Policy: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a> · How Google uses information from sites or apps that use its services: <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a></p>
-<h2>8. Children</h2>
-<p>The app is meant for people aged 13 and over and is not directed at children under 13.</p>
-<h2>9. Your choices</h2>
-<ul><li>Ad consent (where applicable): app settings → Ad choices</li><li>Advertising ID: Android settings</li><li>Data on the device: uninstall the app</li><li>Other requests and questions: the contact above</li></ul>
-<h2>10. Changes</h2>
-<p>If this policy changes, this page will say so with a new effective date.</p>
-</section>
-<hr>
-<section id="ja" lang="ja">
-<h1>おばけナンプレ プライバシーポリシー</h1>
-<ul><li>施行日：2026年12月10日</li><li>運営者：Ponykit（뿜뿜）</li><li>お問い合わせ：<a href="mailto:ponykit@gmail.com">ponykit@gmail.com</a></li></ul>
-<p>このポリシーは Android アプリ「おばけナンプレ」（以下「本アプリ」）に適用されます。</p>
-<h2>1. 本アプリが直接あつかう情報</h2>
-<p>本アプリにはアカウント・会員登録・運営者のサーバーがありません。進みぐあい（クリアしたステージ、記録、きょうのパズルの連続記録）と設定はこの端末の中だけに保存され、運営者には送信されません。本アプリを削除すると、端末内の情報も削除されます。端末の Android バックアップの設定によっては、これらの情報がお使いの Google アカウントのバックアップに含まれることがあります。</p>
-<h2>2. 広告（Google AdMob）</h2>
-<p>最初の章（20問）のあとは、ステージのあいだに1日1回まで全画面広告を表示し、そのために Google の Google Mobile Ads SDK を使います。この SDK は、広告の配信・測定・分析・不正防止のため、次の情報を自動的に収集して Google に送信します（送信は TLS で暗号化）。</p>
-<ul><li>IP アドレス（おおよその位置の推定に使われます）</li><li>アプリ内の操作（起動、タップ、動画の視聴など）</li><li>診断情報（クラッシュログ、起動時間など）</li><li>端末の識別子（Android 広告 ID、アプリセット ID）</li></ul>
-<p>EEA・英国など法律で必要な地域では、Google の同意ツール（User Messaging Platform）で先に同意を確認し、アプリの設定の「広告の設定」からいつでも変更できます。広告 ID は Android の設定でリセット・削除できます。「広告を消す」を購入すると広告は表示されません。広告は13歳以上向けの区分（PG 以下）のみをリクエストします。</p>
-<h2>3. 利用統計とリモート設定（Google Firebase）</h2>
-<p>本アプリの改善と広告の回数の調整のため、Google Analytics for Firebase と Firebase Remote Config を使います。</p>
-<ul><li>本アプリが送るイベント：ステージクリア（ステージ番号・ミスの数・かかった時間・解き直しかどうか・評価）、きょうのパズルのクリア（番号・ミスの数・かかった時間・連続日数）、結果のシェア（きょう／過去のパズル、シェアの方法）。名前や連絡先など個人を特定できる情報は送りません。</li><li>Firebase が自動で収集する情報：アプリインスタンス ID と Firebase インストール ID、マスクされた IP アドレスから得たおおよその位置、起動・画面・セッションの情報、アプリ内購入のイベント（商品 ID・名前・価格）、国・言語・タイムゾーン・OS のバージョン。</li><li>本アプリは、Firebase が広告 ID を収集しないよう、広告のパーソナライズ信号を使わないよう設定しています。</li><li>送信は HTTPS（TLS）で暗号化されます。保持期間：Google アナリティクスのイベント単位のデータは 2 か月、ユーザー単位のデータは最後の利用から 14 か月保持したあと削除されます（集計レポートは残ります）。</li></ul>
-<h2>4. 購入（Google Play の決済）</h2>
-<p>「広告を消す」の購入は Google Play が処理します。本アプリは支払い方法の情報を受け取らず、購入済みかどうかだけを端末から Google Play に直接確認します（運営者のサーバーは通りません）。</p>
-<h2>5. Google Play のアップデート・レビュー機能</h2>
-<p>新しいバージョンのお知らせとアプリ内レビューのリクエストは Google Play が処理します。本アプリはレビューを書いたかどうかを知ることはできません。</p>
-<h2>6. 通知とシェア</h2>
-<ul><li>「きょうのパズル」の通知は端末の中で予約され（サーバーなし）、設定の「パズルのお知らせ」でオフにできます。</li><li>結果のシェアには端末のシェア画面を使い、何をどこへ送るかはご自身で選びます。シェアする文にはパズルの番号・タイム・ミスの数・連続日数とストアのリンクが入ります。</li></ul>
-<h2>7. 情報の提供先（国外への移転）</h2>
-<div class="scroll"><table><thead><tr><th>提供先</th><th>国</th><th>項目</th><th>目的</th><th>時期・方法</th></tr></thead><tbody><tr><td>Google LLC（AdMob、User Messaging Platform）</td><td>アメリカ</td><td>第2項の項目</td><td>広告の配信・測定、同意の管理、不正防止</td><td>利用中に SDK がネットワークで送信</td></tr><tr><td>Google LLC（Firebase）</td><td>アメリカ</td><td>第3項の項目</td><td>利用統計、リモート設定</td><td>利用中に SDK がネットワークで送信</td></tr><tr><td>Google LLC（Google Play）</td><td>アメリカ</td><td>購入の状態</td><td>購入の処理・確認</td><td>購入時・起動時</td></tr></tbody></table></div>
-<p>保持期間は Google のポリシーと設定にしたがいます。Google プライバシーポリシー：<a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a> ・ Google のサービスを使うサイトやアプリから収集した情報の Google による使用：<a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a></p>
-<h2>8. 子ども</h2>
-<p>本アプリは13歳以上を対象としており、13歳未満の子どもを対象としていません。</p>
-<h2>9. 選べること</h2>
-<ul><li>広告の同意（該当地域）：アプリの設定 → 広告の設定</li><li>広告 ID：Android の設定</li><li>端末内の情報：アプリの削除</li><li>そのほかのご依頼・お問い合わせ：上記の連絡先</li></ul>
-<h2>10. 変更</h2>
-<p>このポリシーを変更するときは、新しい施行日とともにこのページでお知らせします。</p>
-</section>
+<p lang="ko">이 페이지는 옮겨졌습니다.</p>
+<p lang="en">This page has moved.</p>
+<p lang="ja">このページは移動しました。</p>
+<p><a href="https://ponykit.github.io/ghost-puzzle/privacy/">https://ponykit.github.io/ghost-puzzle/privacy/</a></p>
 </main>
 </body>
 </html>
